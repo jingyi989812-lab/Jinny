@@ -26,7 +26,7 @@ PAGES = {
     <div style="color:#1F5F5B;font-size:20px;margin-bottom:10px;">01 新品上市 · FB</div>
     【产品名】今天正式上架了！<br>这次我们前后试了【次数】个版本，主要在调【一个细节】……<br><span style="color:#E8735A;">上新这【天数】天，【优惠】。</span>
   </div>
-  <div class="tag" style="font-size:22px;position:relative;">马来西亚版 · 中英双语</div>
+  <div class="tag" style="font-size:22px;position:relative;">中英双语 · 可编辑</div>
   <div style="font-size:84px;margin-top:34px;letter-spacing:2px;position:relative;">小店促销<br>文案填空包</div>
   <div style="font-size:26px;margin-top:26px;color:#F6E7C8;position:relative;">FB / IG · 小红书 · WhatsApp · English</div>
   <div style="position:absolute;left:80px;bottom:64px;font-size:21px;width:720px;">
@@ -38,7 +38,7 @@ PAGES = {
     "缩略图_600x600.png": (600, 600, """
 <div class="teal" style="width:600px;height:600px;padding:56px 54px;position:relative;overflow:hidden;">
   <div style="position:absolute;right:-90px;bottom:-90px;width:330px;height:330px;border-radius:50%;background:#2A7A74;"></div>
-  <div class="tag" style="font-size:20px;position:relative;">马来西亚版</div>
+  <div class="tag" style="font-size:20px;position:relative;">中英双语</div>
   <div style="font-size:62px;margin-top:34px;line-height:1.25;position:relative;">小店促销<br>文案填空包</div>
   <div style="font-size:22px;margin-top:26px;color:#F6E7C8;position:relative;">FB / IG · 小红书 · WhatsApp · EN</div>
   <div style="position:absolute;left:54px;bottom:52px;font-size:28px;">20 场景 · <span style="color:#F6B39F;">80 条模板</span></div>
@@ -72,7 +72,7 @@ PAGES = {
       <div style="background:#1F5F5B;color:#fff;border-radius:16px;padding:24px 28px;">
         每个场景 4 个版本：<br><span style="color:#F6E7C8;">FB / IG · 小红书 · WhatsApp · English</span>
       </div>
-      <div style="margin-top:22px;">+ 40 句开头（中 30 · 英 10）<br>+ 6 段短视频口播脚本<br>+ 马来西亚全年活动日历 + 2027 日期<br>+ 5 个行业填写示例<br>+ 发布前自查 + 马来西亚合规提醒<br>+ Excel 策划 / 内容日历 / 复盘表</div>
+      <div style="margin-top:22px;">+ 40 句开头（中 30 · 英 10）<br>+ 6 段短视频口播脚本<br>+ 全年活动日历 + 2027 日期参考<br>+ 5 个行业填写示例<br>+ 发布前自查 + 合规提醒<br>+ Excel 策划 / 内容日历 / 复盘表</div>
     </div>
   </div>
 </div>"""),

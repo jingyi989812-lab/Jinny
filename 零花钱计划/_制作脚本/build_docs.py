@@ -27,7 +27,7 @@ header#title-block-header { background: #1F5F5B; color: #fff; padding: 34mm 14mm
        page-break-after: always; min-height: 262mm; }
 header#title-block-header .title { font-size: 34pt; margin: 0 0 6mm; letter-spacing: 1px; color: #fff; border: none; }
 header#title-block-header .subtitle { font-size: 14pt; margin: 0; color: #F6E7C8; }
-header#title-block-header::after { content: "20 个场景 · 80 条填空模板 · 40 句开头 · 6 段短视频脚本 · 马来西亚节日日历 · Excel 策划复盘表";
+header#title-block-header::after { content: "20 个场景 · 80 条填空模板 · 40 句开头 · 6 段短视频脚本 · 全年活动日历 · Excel 策划复盘表";
        display: block; margin-top: 18mm; font-size: 11pt; color: #d9ebe8; line-height: 1.8; }
 h1 { color: #1F5F5B; font-size: 17pt; border-bottom: 2px solid #E8735A; padding-bottom: 2mm; margin-top: 4mm;
      page-break-before: always; }
@@ -49,7 +49,7 @@ a { color: #1F5F5B; word-break: break-all; }
 </style>
 """
 
-README_TXT = """小店促销文案填空包（马来西亚版）— 文件说明
+README_TXT = """小店促销文案填空包（中英双语）— 文件说明
 
 1. 小店促销文案填空包.pdf
    阅读、打印用。从「先看这里：3 步用法」开始看。
@@ -96,7 +96,7 @@ const {{ chromium }} = require('playwright');
   await p.pdf({{ path: '{pdf}', format: 'A4', printBackground: true,
     displayHeaderFooter: true,
     headerTemplate: '<div></div>',
-    footerTemplate: '<div style="width:100%;font-size:8px;color:#8a9694;text-align:center;font-family:WenQuanYi Zen Hei;">小店促销文案填空包（马来西亚版） · <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+    footerTemplate: '<div style="width:100%;font-size:8px;color:#8a9694;text-align:center;font-family:WenQuanYi Zen Hei;">小店促销文案填空包 · <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
     margin: {{ top: '16mm', bottom: '18mm', left: '15mm', right: '15mm' }} }});
   await b.close();
 }})();
